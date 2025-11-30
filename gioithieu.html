@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng So Sánh Sàn Thương Mại Điện Tử</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0d1117;
+            color: #c9d1d9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 40px;
+            color: white;
+            font-weight: 800;
+        }
+
+        p.description {
+            text-align: center;
+            color: #b3b3b3;
+            max-width: 800px;
+            margin: 10px auto 40px;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+
+        /* CARD */
+        .card {
+            /* Thuộc tính chung cho Card */
+            background: #161b22; 
+            border-radius: 15px;
+            position: relative;
+            overflow: hidden;
+            padding: 20px; 
+            border: 1px solid #2d333b; 
+        }
+
+        /* MÀU SẮC ĐẶC TRƯNG CHO 8 SÀN TMĐT */
+        .card.shopee {
+            background-color: #560a16;
+            border-color: #8a0c1f;
+        }
+        .card.lazada {
+            background-color: #0b1f41;
+            border-color: #1a3a6b;
+        }
+        .card.tiki {
+            background-color: #0c433b;
+            border-color: #1a6b61;
+        }
+        .card.taobao {
+            background-color: #5b280b;
+            border-color: #8a3f12;
+        }
+        .card.amazon {
+            background-color: #5a3807; /* Vàng cam đậm */
+            border-color: #87550a;
+        }
+        .card.ebay {
+            background-color: #2e0b4a; /* Tím đậm */
+            border-color: #4a127a;
+        }
+        .card.alibaba {
+            background-color: #61350a; /* Cam đậm */
+            border-color: #94510f;
+        }
+        .card.chotot {
+            background-color: #0e3e14; /* Xanh lá đậm */
+            border-color: #1a6b24;
+        }
+
+        .title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .title span {
+            font-size: 28px;
+        }
+
+        .name {
+            font-size: 24px;
+            font-weight: 700;
+            color: white;
+        }
+
+        .summary {
+            font-style: italic;
+            font-size: 14px;
+            color: #c9d1d9;
+            margin: 10px 0 20px;
+        }
+
+        .box {
+            background: #1b1f24;
+            padding: 12px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .box h3 {
+            margin: 0 0 5px;
+            color: #9ba3af;
+            font-size: 13px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .footer {
+            border-top: 1px solid #2d333b;
+            margin-top: 15px;
+            padding-top: 15px;
+        }
+
+        .footer-item {
+            background: #0f1419;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .yellow { color: #f2cc60; font-weight: bold; }
+        .green { color: #8ae29f; font-weight: bold; }
+
+        /* màu nền mô hình */
+        .red { background: #dc3545; }
+        .blue { background: #0d6efd; }
+        .cyan { background: #0dcaf0; }
+        .orange { background: #fd7e14; }
+        .lime { background: #74c52c; }
+        .indigo { background: #6610f2; }
+        .teal { background: #20c997; }
+    </style>
+</head>
+
+<body>
+
+    <h1>Bảng So Sánh Thông Minh Giữa Các Sàn Thương Mại Điện Tử</h1>
+    <p class="description">
+        Khám phá và đánh giá toàn diện các sàn thương mại điện tử hàng đầu như Shopee, Lazada, Tiki, Sendo, Alibaba, Amazon, eBay và Chợ Tốt — nơi kết nối hàng triệu người mua và người bán mỗi ngày.
+    </p>
+
+    <div class="grid">
+
+        <!-- Shopee -->
+        <div class="card shopee">
+            <div class="title">
+                <span>🛍️</span>
+                <div class="name">Shopee</div>
+            </div>
+            <div class="summary">Sàn TMĐT di động hàng đầu, tập trung vào trải nghiệm mua sắm cộng đồng và giải trí.</div>
+
+            <div class="box">
+                <h3>Thị trường mục tiêu:</h3>
+                Việt Nam & Đông Nam Á — giới trẻ.
+            </div>
+
+            <div class="box">
+                <h3>Mô hình kinh doanh:</h3>
+                <span class="tag orange">B2C & C2C</span>
+            </div>
+
+            <div class="box">
+                <h3>Lợi ích & Điểm mạnh:</h3>
+               Miễn phí vận chuyển, Flash Sale, Shopee Live, game, mã giảm giá phong phú.
+            </div>
+
+            <div class="footer">
+                <div class="footer-item">
+                    <span>Giá:</span><span class="yellow">Rất cạnh tranh (Thấp).</span>
+                </div>
+                <div class="footer-item">
+                    <span>Độ thuận tiện:</span><span class="green"> Rất cao (Ứng dụng thân thiện, nhiều khuyến mãi).</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lazada -->
+        <div class="card lazada">
+            <div class="title"><span>🛒</span><div class="name">Lazada</div></div>
+            <div class="summary">Thương hiệu mạnh, công nghệ & logistics bền vững.</div>
+
+            <div class="box"><h3>Thị trường:</h3>Việt Nam & Đông Nam Á.</div>
+            <div class="box"><h3>Mô hình:</h3><span class="tag blue">B2C & B2B2C</span></div>
+            <div class="box"><h3>Điểm mạnh:</h3>LazMall, hàng chính hãng.</div>
+
+            <div class="footer">
+                <div class="footer-item"><span>Giá:</span><span class="yellow">Vừa</span></div>
+                <div class="footer-item"><span>Thuận tiện:</span><span class="green">Cao</span></div>
+            </div>
+        </div>
+
+        <!-- Tiki -->
+        <div class="card tiki">
+            <div class="title"><span>🚀</span><div class="name">Tiki</div></div>
+            <div class="summary">Cam kết giao nhanh, hàng chính hãng.</div>
+
+            <div class="box"><h3>Thị trường:</h3>Việt Nam.</div>
+            <div class="box"><h3>Mô hình:</h3><span class="tag cyan">B2C</span></div>
+            <div class="box"><h3>Điểm mạnh:</h3>TikiNOW 2H, chất lượng cao.</div>
+
+            <div class="footer">
+                <div class="footer-item"><span>Giá:</span><span class="yellow">Trung bình cao</span></div>
+                <div class="footer-item"><span>Thuận tiện:</span><span class="green">Rất cao</span></div>
+            </div>
+        </div>
+
+        <!-- Taobao -->
+        <div class="card taobao">
+            <div class="title"><span>🧡</span><div class="name">Taobao</div></div>
+            <div class="summary">Hàng giá rẻ, nguồn hàng lớn nhất Trung Quốc.</div>
+
+            <div class="box"><h3>Thị trường:</h3>Trung Quốc & người nhập hàng.</div>
+            <div class="box"><h3>Mô hình:</h3><span class="tag orange">C2C & B2C</span></div>
+            <div class="box"><h3>Điểm mạnh:</h3>Giá rẻ, nguồn hàng khổng lồ.</div>
+
+            <div class="footer">
+                <div class="footer-item"><span>Giá:</span><span class="yellow">Rất thấp</span></div>
+                <div class="footer-item"><span>Thuận tiện:</span><span class="green">Trung bình</span></div>
+            </div>
+        </div>
+
+        <!-- Amazon -->
+        <div class="card amazon">
+            <div class="title"><span>🌍</span><div class="name">Amazon</div></div>
+            <div class="summary">Sàn TMĐT lớn nhất thế giới.</div>
+
+            <div class="box"><h3>Thị trường:</h3>Toàn cầu.</div>
+            <div class="box"><h3>Mô hình:</h3><span class="tag orange">B2C & B2B</span></div>
+            <div class="box"><h3>Điểm mạnh:</h3>Prime giao nhanh, uy tín.</div>
+
+            <div class="footer">
+                <div class="footer-item"><span>Giá:</span><span class="yellow">Trung bình</span></div>
+                <div class="footer-item"><span>Thuận tiện:</span><span class="green">Cao</span></div>
+            </div>
+        </div>
+
+        <!-- eBay -->
+        <div class="card ebay">
+            <div class="title"><span>🏺</span><div class="name">eBay</div></div>
+            <div class="summary">Mua bán đồ độc, đấu giá.</div>
+
+            <div class="box"><h3>Thị trường:</h3>Quốc tế.</div>
+            <div class="box"><h3>Mô hình:</h3><span class="tag lime">C2C & B2C</span></div>
+            <div class="box"><h3>Điểm mạnh:</h3>Đấu giá, đồ hiếm.</div>
+
+            <div class="footer">
+                <div class="footer-item"><span>Giá:</span><span class="yellow">Biến động</span></div>
+                <div class="footer-item"><span>Thuận tiện:</span><span class="green">Trung bình</span></div>
+            </div>
+        </div>
+
+        <!-- Alibaba -->
+        <div class="card alibaba">
+            <div class="title"><span>🏭</span><div class="name">Alibaba</div></div>
+            <div class="summary">Nguồn hàng sỉ toàn cầu.</div>
+
+            <div class="box"><h3>Thị trường:</h3>Doanh nghiệp.</div>
+            <div class="box"><h3>Mô hình:</h3><span class="tag indigo">B2B</span></div>
+            <div class="box"><h3>Điểm mạnh:</h3>Giá sỉ, làm việc trực tiếp nhà máy.</div>
+
+            <div class="footer">
+                <div class="footer-item"><span>Giá:</span><span class="yellow">Rất thấp</span></div>
+                <div class="footer-item"><span>Thuận tiện:</span><span class="green">Trung bình</span></div>
+            </div>
+        </div>
+
+        <!-- Chợ Tốt -->
+        <div class="card chotot">
+            <div class="title"><span>🏘️</span><div class="name">Chợ Tốt</div></div>
+            <div class="summary">Rao vặt & mua bán đồ cũ nhanh chóng.</div>
+
+            <div class="box"><h3>Thị trường:</h3>Việt Nam.</div>
+            <div class="box"><h3>Mô hình:</h3><span class="tag teal">C2C</span></div>
+            <div class="box"><h3>Điểm mạnh:</h3>Giao dịch gần nhà, thương lượng.</div>
+
+            <div class="footer">
+                <div class="footer-item"><span>Giá:</span><span class="yellow">Đa dạng</span></div>
+                <div class="footer-item"><span>Thuận tiện:</span><span class="green">Rất cao</span></div>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="description" style="margin-top:40px;">
+        Thông tin mang tính tham khảo, giá và lợi ích có thể thay đổi.
+    </p>
+
+</body>
+</html>
